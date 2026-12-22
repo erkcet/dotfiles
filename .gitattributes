@@ -1,0 +1,2 @@
+# The half-block landscape contains ANSI color escapes. Keep it byte-for-byte.
+*.ans binary
