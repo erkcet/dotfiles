@@ -1,0 +1,39 @@
+# Afterglow • deep indigo, sunset highlights, mint for successful commands.
+background = 101020
+foreground = e8e6f8
+selection-background = 463967
+selection-foreground = fff7ec
+cursor-color = ffc383
+cursor-text = 101020
+cursor-style = block
+cursor-style-blink = false
+palette = 0=#27263f
+palette = 1=#ff708e
+palette = 2=#68e5c2
+palette = 3=#ffc27a
+palette = 4=#8daaff
+palette = 5=#cf9bff
+palette = 6=#6ad9f7
+palette = 7=#d6d4eb
+palette = 8=#9593b7
+palette = 9=#ff92a1
+palette = 10=#96ffda
+palette = 11=#ffdd98
+palette = 12=#afc4ff
+palette = 13=#f4aeef
+palette = 14=#99e9ff
+palette = 15=#fff5ec
+
+# Keep the native window controls and the familiar macOS tab shortcuts.
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 12
+# At 12 pt with these margins, Ghostty 1.4 adds six columns and one row for a 110 x 60 grid.
+window-width = 104
+window-height = 59
+window-padding-x = 22
+window-padding-y = 14
+window-theme = dark
+macos-titlebar-style = transparent
+macos-titlebar-proxy-icon = hidden
+# Load integration explicitly in the bundled zsh startup file.
+shell-integration = none
